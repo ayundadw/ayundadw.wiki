@@ -1,0 +1,35 @@
+
+welcome to tugas ASD!!!
+
+Pada bab kali ini kita akan membahas mengenai bab pertama atau chapter pertama dari textbook yang kita gunakan topiknya adalah introduction to algorithms. Pada bab ini disini disebutkan bahwa dalam bab pertama ini akan menjadi fondasi untuk mempelajari topik berikutnya dalam textbook ini. Yang kedua kita akan diajak untuk menulis algoritma pertama kita yaitu paint research untuk pengingat ketika kita akan belajar running time dari suatu algoritma atau biasa dikenal dengan istilah detail rotation. Lalu slide selanjutnya adalah introduction nagori tommy set of instructions for accomplishing disini algoritma ini bisa didefinisikan sebagai sekumpulan instruksi untuk menyelesaikan suatu hal tugas tertentu algorithm. Students book for inclusion because you’re fast horders of interesting problems or broad , buku ini akan membahas sejumlah algoritma yang sengaja dipilih karna beberapa alasan . yang pertama adalah karena algoritma tersebut cepat  untuk menyelesaikan problem-problem yang cukup menarik. kita akan memahami yang namanya running time, kita selalu dihadapkan pada kebutuhan untuk memilih algoritma yang paling efisien dimana kita selalu berusaha untuk melakukan optimasi baik dalam hal waktu maupun ukuran waktu. 
+
+Pada bagian pertama akan kita sudah mempelajari binary search dan juga simple search. running time merujuk pada jumlah waktu yang dibutuhkan oleh sebuah program atau algoritma untuk menyelesaikan tugasnya. Dalam pemrograman, pemahaman tentang waktu eksekusi sangat penting karena mempengaruhi kinerja dan efisiensi program secara keseluruhan. sedangkan Binary search adalah algoritma pencarian yang efisien digunakan untuk mencari elemen tertentu dalam sebuah array atau daftar yang terurut. Algoritma ini bekerja dengan membagi array menjadi dua bagian dan kemudian melakukan pencarian pada bagian yang relevan berdasarkan perbandingan dengan elemen tengah.
+
+Kesimpulan:
+Running Time adalah faktor penting dalam pemrograman yang mempengaruhi kinerja dan efisiensi program. Dengan memahami konsep ini dan menerapkannya pada algoritma seperti binary search, pengembang dapat membuat program yang lebih efisien dan responsif. Binary search adalah contoh yang baik dari bagaimana pemahaman tentang waktu eksekusi dapat digunakan untuk memilih dan mengimplementasikan algoritma yang efisien dalam berbagai konteks pemrograman.
+
+
+Pendahuluan tentang Notasi Big O:
+Notasi Big O adalah konsep matematika yang digunakan dalam ilmu komputer untuk menggambarkan efisiensi atau kompleksitas algoritma. Ini menyediakan cara standar untuk mengekspresikan kompleksitas waktu atau ruang dari sebuah algoritma sebagai fungsi dari ukuran input. Notasi Big O sangat penting untuk menganalisis dan membandingkan kinerja algoritma, membantu pengembang memahami bagaimana algoritma mereka akan berkembang seiring dengan bertambahnya ukuran input.
+
+Kesimpulan:
+Notasi Big O adalah konsep dasar dalam ilmu komputer, menyediakan metode standar untuk menganalisis efisiensi dan skalabilitas algoritma. Dengan memahami Notasi Big O, pengembang dapat membuat keputusan yang terinformasi saat merancang algoritma, mengoptimalkan kinerja, dan mengelola sumber daya dengan efektif. Ini menjadi landasan bagi analisis algoritma dan memainkan peran penting dalam pengembangan sistem perangkat lunak yang efisien.
+contoh kasus:
+Di sini kita dihadapkan pada suatu contoh kasus book is writing essays algorithm for NASA. dalam kasus ini ada seseorang yang namanya Bob Bop ini diminta untuk menuliskan suatu algoritma yang akan digunakan oleh Nasa algoritma ini akan dijalankan sewaktu melakukan pendataan roket di bulan dimana algoritma ini digunakan untuk membantu proses perhitungan terkait lokasi pendaratan dan untuk kasus ini pop hanya memiliki waktu 10 detik saja. Bob sedang mencoba untuk memutuskan antara pencarian sederhana dan pencarian biner. Algoritmanya harus cepat dan benar. Bob menuliskan algoritma Sin persatu ini maka sangat kecil kemungkinan untuk membuat suatu kesalahan.
+
+Konsep Utama:
+1.Kompleksitas Waktu: Notasi Big O utamanya berurusan dengan kompleksitas waktu, menunjukkan bagaimana runtime dari sebuah algoritma berkembang relatif terhadap ukuran input. Ini mengukur skenario kasus terburuk, mewakili batas atas dari runtime algoritma.
+2.Kompleksitas Ruang: Selain kompleksitas waktu, Notasi Big O juga dapat digunakan untuk menganalisis penggunaan ruang atau memori dari sebuah algoritma. Ini menunjukkan bagaimana kebutuhan memori dari sebuah algoritma berkembang seiring dengan ukuran input.
+3.Notasi: Notasi Big O direpresentasikan menggunakan huruf "O" diikuti oleh sebuah fungsi. Fungsi tersebut menjelaskan hubungan antara ukuran input dan runtime terburuk dari algoritma. Notasi umum meliputi O(1), O(n), O(n^2), O(log n), dll.
+4.O(1) Waktu Konstan: Algoritma dengan kompleksitas waktu konstan mengeksekusi dalam jumlah waktu yang tetap, terlepas dari ukuran input. Algoritma-algoritma ini dianggap sangat efisien karena runtime mereka tetap sama bahkan saat input bertambah.
+5.O(n) Waktu Linear: Kompleksitas waktu linear menunjukkan bahwa runtime dari algoritma berkembang secara linear dengan ukuran input. Dengan kata lain, saat ukuran input bertambah, waktu yang diambil oleh algoritma juga bertambah secara linear.
+6.O(n^2) Waktu Kuadrat: Kompleksitas waktu kuadrat menunjukkan bahwa runtime dari algoritma berkembang secara 
+
+kuadrat dengan ukuran input. Algoritma-algoritma dengan kompleksitas waktu kuadrat kurang efisien, terutama untuk input yang besar, karena runtime meningkat secara signifikan dengan setiap elemen input tambahan.
+7.Kasus Terbaik, Rata-rata, dan Terburuk: Notasi Big O biasanya menggambarkan skenario kasus terburuk, tetapi juga dapat digunakan untuk menganalisis kompleksitas terbaik dan rata-rata. Ini memberikan wawasan tentang bagaimana algoritma berperforma dalam kondisi yang berbeda.
+
+Pentingnya:
+1.Analisis Kinerja: Notasi Big O memungkinkan pengembang untuk menganalisis dan membandingkan kinerja algoritma secara objektif. Dengan memahami kompleksitas waktu dan ruang, pengembang dapat memilih algoritma paling efisien untuk sebuah masalah yang diberikan.
+2.Skalabilitas: Memahami skalabilitas algoritma adalah hal yang penting, terutama dalam skenario di mana dataset atau input besar terlibat. Notasi Big O membantu memprediksi bagaimana algoritma akan berperilaku saat ukuran input bertambah, memungkinkan untuk pengelolaan sumber daya dan optimasi yang lebih baik.
+3.Perancangan Algoritma: Pengetahuan tentang Notasi Big O mempengaruhi perancangan algoritma. Pengembang berusaha untuk merancang algoritma dengan kompleksitas waktu dan ruang yang lebih rendah untuk memastikan kinerja yang efisien, terutama dalam aplikasi di mana kecepatan dan penggunaan sumber daya merupakan faktor penting.
+
