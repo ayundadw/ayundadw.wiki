@@ -1,6 +1,6 @@
-Algorithm adalah serangkaian langkah-langkah terstruktur yang dirancang untuk menyelesaikan suatu masalah atau menyelesaikan tugas tertentu. Dalam pemrograman dan ilmu komputer, algoritma berperan sebagai panduan untuk menyelesaikan suatu masalah dengan cara yang terorganisir dan efisien.Buku ini akan membahas sejumlah algoritma yang sengaja dipilih karena beberapa alasan. Alasan pertama adalah karena algoritma tersebut cepat. Lalu karena algoritma tersebut juga menyelesaikan problem – problem yang cukup menarik atau kombinasi dari keduanya. Algoritma yang disertakan dalam text book ini dapat dibilang sebagai algoritma yang cukup populer, maka hampir bisa dipastikan implementasi dari algoritma tersebut juga tersedia dalam bahasa pemrograman yang menjadi favorit bagi semuanya.Text book ini lebih menerapkan dalam penggunaan bahasa pemrograman pada pyhton.
+#Algorithm adalah serangkaian langkah-langkah terstruktur yang dirancang untuk menyelesaikan suatu masalah atau menyelesaikan tugas tertentu. Dalam pemrograman dan ilmu komputer, algoritma berperan sebagai panduan untuk menyelesaikan suatu masalah dengan cara yang terorganisir dan efisien.Buku ini akan membahas sejumlah algoritma yang sengaja dipilih karena beberapa alasan. Alasan pertama adalah karena algoritma tersebut cepat. Lalu karena algoritma tersebut juga menyelesaikan problem – problem yang cukup menarik atau kombinasi dari keduanya. Algoritma yang disertakan dalam text book ini dapat dibilang sebagai algoritma yang cukup populer, maka hampir bisa dipastikan implementasi dari algoritma tersebut juga tersedia dalam bahasa pemrograman yang menjadi favorit bagi semuanya.Text book ini lebih menerapkan dalam penggunaan bahasa pemrograman pada pyhton.
 
-Binary search adalah algoritma pencarian yang digunakan untuk menemukan posisi suatu elemen tertentu dalam sebuah daftar atau array yang terurut secara teratur. Algoritma ini bekerja dengan membagi daftar menjadi dua bagian setiap kali pencarian dilakukan, kemudian membandingkan elemen tengah dengan elemen yang dicari. Jika elemen tengah sama dengan elemen yang dicari, pencarian selesai. Jika tidak, algoritma memutuskan bagian mana dari daftar yang harus diproses berikutnya berdasarkan hasil perbandingan. Proses ini diulang sampai elemen yang dicari ditemukan atau tidak ada lagi bagian yang tersisa untuk diproses. Binary search sangat efisien untuk daftar yang besar karena mengurangi jumlah langkah yang diperlukan untuk menemukan elemen yang diinginkan secara signifikan. Kompleksitas waktu binary search adalah O(log n), di mana n adalah jumlah elemen dalam daftar.
+#Binary search adalah algoritma pencarian yang digunakan untuk menemukan posisi suatu elemen tertentu dalam sebuah daftar atau array yang terurut secara teratur. Algoritma ini bekerja dengan membagi daftar menjadi dua bagian setiap kali pencarian dilakukan, kemudian membandingkan elemen tengah dengan elemen yang dicari. Jika elemen tengah sama dengan elemen yang dicari, pencarian selesai. Jika tidak, algoritma memutuskan bagian mana dari daftar yang harus diproses berikutnya berdasarkan hasil perbandingan. Proses ini diulang sampai elemen yang dicari ditemukan atau tidak ada lagi bagian yang tersisa untuk diproses. Binary search sangat efisien untuk daftar yang besar karena mengurangi jumlah langkah yang diperlukan untuk menemukan elemen yang diinginkan secara signifikan. Kompleksitas waktu binary search adalah O(log n), di mana n adalah jumlah elemen dalam daftar.
 
 
 Simple search example:
@@ -32,7 +32,7 @@ Binary search adalah algoritma pencarian yang sangat efisien karena mengurangi j
 
 Dengan demikian, binary search merupakan algoritma pencarian yang sangat efisien, terutama ketika digunakan untuk daftar yang besar. Dengan menggunakan pendekatan logaritmik untuk membagi dan mengecek data, binary search mengurangi jumlah langkah yang diperlukan untuk menemukan elemen yang dicari, membuatnya menjadi pilihan yang baik dalam situasi di mana kinerja dan efisiensi adalah faktor penting.
 
-Kinerja Pencarian Biner
+#Kinerja Pencarian Biner
 Ini adalah pencarian biner. Kita baru saja mempelajari algoritma pertama kita.Inilah berapa banyak angka yang dapat Anda hilangkan setiap saat.
 Misalkan kita memiliki array berikut:
 [2, 4, 7, 10, 13, 15, 18, 20, 23, 25]
@@ -54,7 +54,7 @@ Dengan demikian, kita telah menemukan elemen 15 dalam array menggunakan binary s
 Logaritma
 Logaritma adalah fungsi matematika yang merupakan kebalikan dari fungsi eksponensial. Dalam matematika, logaritma didefinisikan sebagai pangkat yang diperlukan untuk menghasilkan sebuah bilangan tertentu, yang disebut argumen, dari pangkat basis tertentu.Saat kita mencari suatu elemen menggunakan pencarian sederhana, dalam kasus terburuk kita mungkin harus melihat setiap elemen. Jadi untuk daftar 8 angka, kita harus memeriksa paling banyak 8 angka.Untuk pencarian biner, kita harus memeriksa elemen log n dalam kasus terburuk. Untuk daftar 8 elemen, log 8 = 3, karena 2^3 = 8. Jadi untuk daftar 8 angka, Anda harus memeriksa paling banyak 3 angka. 
 
-pencarian biner dalam pyhton:
+#pencarian biner dalam pyhton:
 Berikut adalah contoh implementasi pencarian biner (binary search) dalam Python:
 def binary_search(arr, target):
     left, right = 0, len(arr) - 1
