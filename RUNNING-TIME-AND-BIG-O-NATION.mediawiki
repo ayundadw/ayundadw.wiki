@@ -29,6 +29,7 @@ kuadrat dengan ukuran input. Algoritma-algoritma dengan kompleksitas waktu kuadr
 7.Kasus Terbaik, Rata-rata, dan Terburuk: Notasi Big O biasanya menggambarkan skenario kasus terburuk, tetapi juga dapat digunakan untuk menganalisis kompleksitas terbaik dan rata-rata. Ini memberikan wawasan tentang bagaimana algoritma berperforma dalam kondisi yang berbeda.
 
 Pentingnya:
+
 1.Analisis Kinerja: Notasi Big O memungkinkan pengembang untuk menganalisis dan membandingkan kinerja algoritma secara objektif. Dengan memahami kompleksitas waktu dan ruang, pengembang dapat memilih algoritma paling efisien untuk sebuah masalah yang diberikan.
 2.Skalabilitas: Memahami skalabilitas algoritma adalah hal yang penting, terutama dalam skenario di mana dataset atau input besar terlibat. Notasi Big O membantu memprediksi bagaimana algoritma akan berperilaku saat ukuran input bertambah, memungkinkan untuk pengelolaan sumber daya dan optimasi yang lebih baik.
 3.Perancangan Algoritma: Pengetahuan tentang Notasi Big O mempengaruhi perancangan algoritma. Pengembang berusaha untuk merancang algoritma dengan kompleksitas waktu dan ruang yang lebih rendah untuk memastikan kinerja yang efisien, terutama dalam aplikasi di mana kecepatan dan penggunaan sumber daya merupakan faktor penting.
